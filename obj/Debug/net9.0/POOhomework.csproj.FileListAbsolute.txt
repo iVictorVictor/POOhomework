@@ -1,0 +1,14 @@
+C:\c#  Classes\POOhomework\POOhomework\obj\Debug\net9.0\POOhomework.GeneratedMSBuildEditorConfig.editorconfig
+C:\c#  Classes\POOhomework\POOhomework\obj\Debug\net9.0\POOhomework.AssemblyInfoInputs.cache
+C:\c#  Classes\POOhomework\POOhomework\obj\Debug\net9.0\POOhomework.AssemblyInfo.cs
+C:\c#  Classes\POOhomework\POOhomework\obj\Debug\net9.0\POOhomework.csproj.CoreCompileInputs.cache
+C:\c#  Classes\POOhomework\POOhomework\bin\Debug\net9.0\POOhomework.exe
+C:\c#  Classes\POOhomework\POOhomework\bin\Debug\net9.0\POOhomework.deps.json
+C:\c#  Classes\POOhomework\POOhomework\bin\Debug\net9.0\POOhomework.runtimeconfig.json
+C:\c#  Classes\POOhomework\POOhomework\bin\Debug\net9.0\POOhomework.dll
+C:\c#  Classes\POOhomework\POOhomework\bin\Debug\net9.0\POOhomework.pdb
+C:\c#  Classes\POOhomework\POOhomework\obj\Debug\net9.0\POOhomework.dll
+C:\c#  Classes\POOhomework\POOhomework\obj\Debug\net9.0\refint\POOhomework.dll
+C:\c#  Classes\POOhomework\POOhomework\obj\Debug\net9.0\POOhomework.pdb
+C:\c#  Classes\POOhomework\POOhomework\obj\Debug\net9.0\POOhomework.genruntimeconfig.cache
+C:\c#  Classes\POOhomework\POOhomework\obj\Debug\net9.0\ref\POOhomework.dll
